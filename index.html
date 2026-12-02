@@ -2,17 +2,17 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <!-- هذا السطر يخلي الموقع يتأقلم مع شاشة أي هاتف -->
+ 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>مطعم الذوق</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: Tahoma, Arial, sans-serif; background: #fffaf3; color: #2b2b2b; }
 
-    /* القسم الأول: الصورة الكبيرة واسم المطعم */
+    
     .hero {
       min-height: 90vh;
-      /* غيّر الرابط تاع الصورة بصورة أكل من Unsplash أو Pexels */
+     
       background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
         url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1200') center/cover;
       color: white;
@@ -26,7 +26,7 @@
     .hero h1 { font-size: 2.6rem; margin-bottom: 10px; }
     .hero p { font-size: 1.2rem; margin-bottom: 25px; }
 
-    /* الأزرار */
+ 
     .btn {
       display: inline-block;
       padding: 12px 26px;
@@ -39,11 +39,11 @@
     .btn-call { background: #d9531e; }
     .btn-wa { background: #25d366; }
 
-    /* الأقسام */
+   
     section { padding: 40px 20px; max-width: 900px; margin: auto; }
     h2 { text-align: center; color: #d9531e; margin-bottom: 25px; }
 
-    /* بطاقات المنيو */
+   
     .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
     .card { background: white; border-radius: 14px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
     .card h3 { margin-bottom: 6px; }
@@ -52,7 +52,7 @@
     .hours { text-align: center; line-height: 2; }
     .map iframe { width: 100%; height: 300px; border: 0; border-radius: 14px; }
 
-    /* زر الواتساب الثابت تحت الشاشة */
+    
     .float-wa {
       position: fixed;
       bottom: 20px;
@@ -71,19 +71,19 @@
 </head>
 <body>
 
-  <!-- القسم الأول -->
+  
   <div class="hero">
     <h1>اسم المطعم</h1>
     <p>أكل طازج وطعم أصيل، كل يوم</p>
     <div>
-      <!-- زر الاتصال: tel: وبعده الرقم -->
-      <a class="btn btn-call" href="tel:+213558782234">اتصل بنا</a>
-      <!-- زر واتساب: wa.me وبعده الرقم بالصيغة الدولية بدون صفر ولا زائد، وبعده رسالة جاهزة -->
-      <a class="btn btn-wa" href="https://wa.me/213558782234?text=السلام عليكم، نحب نطلب">اطلب عبر واتساب</a>
+    
+      <a class="btn btn-call" href="tel:+213661000000">اتصل بنا</a>
+     
+      <a class="btn btn-wa" href="https://wa.me/213661000000?text=السلام عليكم، نحب نطلب">اطلب عبر واتساب</a>
     </div>
   </div>
 
-  <!-- المنيو: انسخ البطاقة وبدّل الاسم والسعر -->
+
   <section>
     <h2>قائمة الطعام</h2>
     <div class="menu">
@@ -94,7 +94,7 @@
     </div>
   </section>
 
-  <!-- أوقات العمل -->
+ 
   <section>
     <h2>أوقات العمل</h2>
     <div class="hours">
@@ -103,7 +103,7 @@
     </div>
   </section>
 
-  <!-- الخريطة: من Google Maps اضغط مشاركة ثم تضمين خريطة وانسخ الكود وبدّل به هذا السطر -->
+ 
   <section class="map">
     <h2>موقعنا</h2>
     <iframe src="https://www.google.com/maps?q=Algiers&output=embed" loading="lazy"></iframe>
@@ -111,7 +111,7 @@
 
   <footer>© 2026 اسم المطعم - جميع الحقوق محفوظة</footer>
 
-  <!-- زر الواتساب الثابت -->
+ 
   <a class="float-wa" href="https://wa.me/213661000000?text=السلام عليكم">واتساب</a>
 
 </body>
